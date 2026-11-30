@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-12T10:32:00-03:00",
-  "description": "v2.0.7: corrige o agrupamento em níveis do Oracle APEX 26.2. Mantém o distribuidor ativo quando o cabeçalho Região aparece em linha separada; valida notas e Contagem por proprietário + região. Preserva cancelamento, Firebase, backups e auditoria.",
+  "updatedAt": "2026-11-30T17:00:00-03:00",
+  "description": "v2.0.8: novo visual do painel e do aviso de cancelamento (fonte Plus Jakarta Sans, cores por praça). Lógica de captura, Firebase e cancelamento igual à v2.0.7.",
   "channels": {
     "teresina": {
-      "version": "2.0.7",
-      "path": "releases/2.0.7/teresina/nexus-teresina.js",
-      "sha256": "c6777b8a557cb0346f7471789189a6624208c117a2c9d550dfe3ddb1e6d638c3",
+      "version": "2.0.8",
+      "path": "releases/2.0.8/teresina/nexus-teresina.js",
+      "sha256": "e3f68d7ba47f4e9dc1330d32479dd2c55918d217ea764c5a0573a7737a184448",
       "ecosystemKey": "teresina",
       "ecosystemName": "TERESINA"
     },
     "palmas": {
-      "version": "2.0.7",
-      "path": "releases/2.0.7/palmas/nexus-palmas.js",
-      "sha256": "1430d28cf6755da151bb685715a1c18f0dd6317c2c1c1326c37433de621a1fa2",
+      "version": "2.0.8",
+      "path": "releases/2.0.8/palmas/nexus-palmas.js",
+      "sha256": "5a8ba1c452df34688c2546078e5badef752485707f5439f07140eeffa3590db4",
       "ecosystemKey": "palmas",
       "ecosystemName": "PALMAS"
     }
